@@ -1,0 +1,17 @@
+{
+  "name": "auralis",
+  "productName": "Auralis",
+  "version": "1.0.0",
+  "description": "Auralis — AI Voice Studio desktop shell",
+  "author": "RushByte Labs",
+  "license": "MIT",
+  "private": true,
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "@electron/packager": "20.3.1",
+    "electron": "45.8.2"
+  }
+}

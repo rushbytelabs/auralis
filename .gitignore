@@ -1,0 +1,58 @@
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+backend/.venv/
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+
+# Desktop shell
+desktop/node_modules/
+desktop/out/
+
+# Build intermediates + installer output (rebuilt by scripts/build_installer.ps1)
+build/
+release/
+
+# Runtime data (renders, preview cache, library, catalog cache)
+data/audio/*
+data/previews/*
+data/library.json
+data/catalog.json
+data/runtime.json
+data/*.tmp
+!data/audio/.gitkeep
+!data/previews/.gitkeep
+
+# MCP tool output copied into projects
+auralis-audio/
+
+# Logs, coverage, OS / editor junk
+*.log
+logs/
+coverage/
+.coverage
+htmlcov/
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
